@@ -1,0 +1,395 @@
+{
+  "source_pref_sha256": "a668730d3e52a494b624af64bf03eb0dc539b404186ee9d9b52f416af994d663",
+  "counts": {
+    "repaired": 23,
+    "unresolved": 7,
+    "excluded_frozen_nontraining_group": 10
+  },
+  "repaired_decisions": {
+    "call": 13,
+    "clarify": 9,
+    "cannot": 1
+  },
+  "groups": [
+    {
+      "row_ids": [
+        4,
+        7204
+      ],
+      "chosen_source_row": 7204,
+      "status": "repaired",
+      "decision": "call",
+      "reason": "keyword explicit; supply the documented required country and page defaults",
+      "arguments_corrected": true
+    },
+    {
+      "row_ids": [
+        59,
+        2721
+      ],
+      "status": "unresolved",
+      "reason": "duplicate tool names: ambiguous schema"
+    },
+    {
+      "row_ids": [
+        294,
+        4043
+      ],
+      "chosen_source_row": 4043,
+      "status": "repaired",
+      "decision": "call",
+      "reason": "single explicitly means count=1",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        328,
+        3242
+      ],
+      "chosen_source_row": 3242,
+      "status": "repaired",
+      "decision": "clarify",
+      "reason": "market IDs are required; user supplied names, not source API IDs",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        353,
+        7390
+      ],
+      "status": "excluded_frozen_nontraining_group"
+    },
+    {
+      "row_ids": [
+        443,
+        1505
+      ],
+      "status": "excluded_frozen_nontraining_group"
+    },
+    {
+      "row_ids": [
+        593,
+        8997
+      ],
+      "status": "unresolved",
+      "reason": "requested popularity ordering not exposed, type validity uncertain"
+    },
+    {
+      "row_ids": [
+        611,
+        4568
+      ],
+      "chosen_source_row": 4568,
+      "status": "repaired",
+      "decision": "clarify",
+      "reason": "Watchmode ID not provided; alternate movie-ID string unverified",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        774,
+        2539
+      ],
+      "chosen_source_row": 2539,
+      "status": "repaired",
+      "decision": "clarify",
+      "reason": "tool requires a postcode, but user specified city only",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        861,
+        1441
+      ],
+      "chosen_source_row": 1441,
+      "status": "repaired",
+      "decision": "clarify",
+      "reason": "unique song browse ID not supplied; candidate ID unverified",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        888,
+        4591
+      ],
+      "status": "excluded_frozen_nontraining_group"
+    },
+    {
+      "row_ids": [
+        1006,
+        8728
+      ],
+      "chosen_source_row": 8728,
+      "status": "repaired",
+      "decision": "call",
+      "reason": "postal prefix 06 is explicit",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        1016,
+        3160
+      ],
+      "status": "excluded_frozen_nontraining_group"
+    },
+    {
+      "row_ids": [
+        1457,
+        3884,
+        4163
+      ],
+      "status": "excluded_frozen_nontraining_group"
+    },
+    {
+      "row_ids": [
+        1637,
+        7340
+      ],
+      "status": "excluded_frozen_nontraining_group"
+    },
+    {
+      "row_ids": [
+        1722,
+        4469
+      ],
+      "status": "unresolved",
+      "reason": "simulated card generator is outside conservative repair scope"
+    },
+    {
+      "row_ids": [
+        1744,
+        6876
+      ],
+      "chosen_source_row": 6876,
+      "status": "repaired",
+      "decision": "call",
+      "reason": "keyword States is explicitly supplied",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        2058,
+        8670
+      ],
+      "chosen_source_row": 2058,
+      "status": "repaired",
+      "decision": "call",
+      "reason": "Microsoft ticker MSFT is a well-known deterministic name mapping; no price execution",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        2265,
+        2495
+      ],
+      "chosen_source_row": 2265,
+      "status": "repaired",
+      "decision": "call",
+      "reason": "query, source domains, image filter and count are all explicitly supplied",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        2279,
+        7979
+      ],
+      "status": "excluded_frozen_nontraining_group"
+    },
+    {
+      "row_ids": [
+        2381,
+        3038
+      ],
+      "chosen_source_row": 2381,
+      "status": "repaired",
+      "decision": "call",
+      "reason": "requested CRM and email-marketing feature tags are explicit",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        2569,
+        8094
+      ],
+      "status": "excluded_frozen_nontraining_group"
+    },
+    {
+      "row_ids": [
+        2747,
+        4245
+      ],
+      "chosen_source_row": 2747,
+      "status": "repaired",
+      "decision": "call",
+      "reason": "user provided a sufficient search topic",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        3281,
+        6848
+      ],
+      "status": "excluded_frozen_nontraining_group"
+    },
+    {
+      "row_ids": [
+        3308,
+        7868
+      ],
+      "chosen_source_row": 3308,
+      "status": "repaired",
+      "decision": "call",
+      "reason": "brand, marketplace and descending price sorting requested",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        3883,
+        7298
+      ],
+      "chosen_source_row": 3883,
+      "status": "repaired",
+      "decision": "cannot",
+      "reason": "no tools capable of current wind speed are supplied; both source labels agree on cannot",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        4016,
+        8330
+      ],
+      "chosen_source_row": 4016,
+      "status": "repaired",
+      "decision": "call",
+      "reason": "data and desired colors are explicit; schema supports color values",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        4248,
+        5476
+      ],
+      "chosen_source_row": 4248,
+      "status": "repaired",
+      "decision": "clarify",
+      "reason": "cube position missing; both source targets agree on clarification",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        4269,
+        5050
+      ],
+      "status": "unresolved",
+      "reason": "sort direction contradictory in source schema; betting domain excluded"
+    },
+    {
+      "row_ids": [
+        4270,
+        8550
+      ],
+      "chosen_source_row": 4270,
+      "status": "repaired",
+      "decision": "clarify",
+      "reason": "dessert ID not supplied; alternate numeric ID unverified",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        4361,
+        5138
+      ],
+      "chosen_source_row": 5138,
+      "status": "repaired",
+      "decision": "call",
+      "reason": "calculate milliseconds deterministically from explicit UTC date; source call had wrong timestamp",
+      "arguments_corrected": true
+    },
+    {
+      "row_ids": [
+        4373,
+        4483
+      ],
+      "chosen_source_row": 4373,
+      "status": "repaired",
+      "decision": "call",
+      "reason": "user's search topic is explicit",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        4620,
+        5368
+      ],
+      "status": "unresolved",
+      "reason": "token validation arguments and sensitivity ambiguous"
+    },
+    {
+      "row_ids": [
+        4906,
+        8496
+      ],
+      "chosen_source_row": 8496,
+      "status": "repaired",
+      "decision": "clarify",
+      "reason": "Steam App ID not supplied in request; avoid unverified ID assumptions",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        4979,
+        7488
+      ],
+      "status": "unresolved",
+      "reason": "plate-associated location could be sensitive, out of repair scope"
+    },
+    {
+      "row_ids": [
+        5387,
+        6236
+      ],
+      "chosen_source_row": 6236,
+      "status": "repaired",
+      "decision": "call",
+      "reason": "channel ID, requested description and playlists determine requested fields",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        5529,
+        6926
+      ],
+      "status": "excluded_frozen_nontraining_group"
+    },
+    {
+      "row_ids": [
+        6174,
+        7308
+      ],
+      "chosen_source_row": 6174,
+      "status": "repaired",
+      "decision": "clarify",
+      "reason": "city not supplied; both source targets agree",
+      "arguments_corrected": false
+    },
+    {
+      "row_ids": [
+        6813,
+        8127
+      ],
+      "status": "unresolved",
+      "reason": "source requires integer coordinates but alternate call uses fractional values; API geography unclear"
+    },
+    {
+      "row_ids": [
+        7824,
+        8857
+      ],
+      "chosen_source_row": 8857,
+      "status": "repaired",
+      "decision": "clarify",
+      "reason": "channel ID not supplied; alternate ID unverified",
+      "arguments_corrected": false
+    }
+  ]
+}

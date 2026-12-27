@@ -1,0 +1,88 @@
+{
+  "name": "repaired-matched-epoch-1",
+  "adapter": "runs/v2_series/repaired/train/step-00438",
+  "adapter_sha256": "9633d67af1e6e5207f961e6ff3c92d8fc569a9e884d7a024bd0994a0ead4b731",
+  "dataset": "prepared_v2",
+  "train_sha256": "d70b8818c872cb831213efff9f28f2e6996d158532d6f0e8bbc95fe5f588a77c",
+  "heldout_sha256": "5bfb027ca8053abb23ed813354146db7def6ce9a692a59e185faed7205c8e1e5",
+  "dev_sha256": "c7388162bba62e2fb0a16149f97e7ca956ea0f8a493e6f2880c9b1d35f90e2ee",
+  "rule": "maximize dev end-to-end with <= v1 + 3pp false calls; ties exact calls then tool name",
+  "metrics": {
+    "rows": 851,
+    "end_to_end_exact_call_or_correct_heuristic_noncall_route": 0.8049353701527615,
+    "binary_call_accuracy": 0.8601645123384254,
+    "three_way_heuristic_route_accuracy": 0.8460634547591069,
+    "tool_name_accuracy_over_expected_call_rows": 0.8333333333333334,
+    "full_call_accuracy_over_expected_call_rows": 0.7246376811594203,
+    "noncall_false_call_rate": 0.1391304347826087,
+    "parse_error_rows": 4
+  },
+  "dev_candidates": [
+    {
+      "name": "original-v1",
+      "rows": 851,
+      "end_to_end_exact_call_or_correct_heuristic_noncall_route": 0.8049353701527615,
+      "binary_call_accuracy": 0.8625146886016452,
+      "three_way_heuristic_route_accuracy": 0.8484136310223267,
+      "tool_name_accuracy_over_expected_call_rows": 0.8152173913043478,
+      "full_call_accuracy_over_expected_call_rows": 0.6992753623188406,
+      "noncall_false_call_rate": 0.12521739130434784,
+      "parse_error_rows": 2
+    },
+    {
+      "name": "control-gpu",
+      "rows": 851,
+      "end_to_end_exact_call_or_correct_heuristic_noncall_route": 0.799059929494712,
+      "binary_call_accuracy": 0.8613396004700352,
+      "three_way_heuristic_route_accuracy": 0.8413631022326674,
+      "tool_name_accuracy_over_expected_call_rows": 0.8043478260869565,
+      "full_call_accuracy_over_expected_call_rows": 0.6920289855072463,
+      "noncall_false_call_rate": 0.12173913043478261,
+      "parse_error_rows": 2
+    },
+    {
+      "name": "weighted",
+      "rows": 851,
+      "end_to_end_exact_call_or_correct_heuristic_noncall_route": 0.800235017626322,
+      "binary_call_accuracy": 0.8531139835487661,
+      "three_way_heuristic_route_accuracy": 0.8437132784958872,
+      "tool_name_accuracy_over_expected_call_rows": 0.8804347826086957,
+      "full_call_accuracy_over_expected_call_rows": 0.7681159420289855,
+      "noncall_false_call_rate": 0.17217391304347826,
+      "parse_error_rows": 3
+    },
+    {
+      "name": "lower-lr-epoch-1",
+      "rows": 851,
+      "end_to_end_exact_call_or_correct_heuristic_noncall_route": 0.7743830787309048,
+      "binary_call_accuracy": 0.8296122209165687,
+      "three_way_heuristic_route_accuracy": 0.8202115158636898,
+      "tool_name_accuracy_over_expected_call_rows": 0.9130434782608695,
+      "full_call_accuracy_over_expected_call_rows": 0.7934782608695652,
+      "noncall_false_call_rate": 0.22434782608695653,
+      "parse_error_rows": 7
+    },
+    {
+      "name": "lower-lr-epoch-2",
+      "rows": 851,
+      "end_to_end_exact_call_or_correct_heuristic_noncall_route": 0.7849588719153937,
+      "binary_call_accuracy": 0.8378378378378378,
+      "three_way_heuristic_route_accuracy": 0.827262044653349,
+      "tool_name_accuracy_over_expected_call_rows": 0.9094202898550725,
+      "full_call_accuracy_over_expected_call_rows": 0.8007246376811594,
+      "noncall_false_call_rate": 0.21043478260869566,
+      "parse_error_rows": 6
+    },
+    {
+      "name": "repaired-matched-epoch-1",
+      "rows": 851,
+      "end_to_end_exact_call_or_correct_heuristic_noncall_route": 0.8049353701527615,
+      "binary_call_accuracy": 0.8601645123384254,
+      "three_way_heuristic_route_accuracy": 0.8460634547591069,
+      "tool_name_accuracy_over_expected_call_rows": 0.8333333333333334,
+      "full_call_accuracy_over_expected_call_rows": 0.7246376811594203,
+      "noncall_false_call_rate": 0.1391304347826087,
+      "parse_error_rows": 4
+    }
+  ]
+}

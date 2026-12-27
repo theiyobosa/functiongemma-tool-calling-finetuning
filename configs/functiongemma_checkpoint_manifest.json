@@ -1,0 +1,16 @@
+{
+  "repo": "google/functiongemma-270m-it",
+  "revision": "39eccb091651513a5dfb56892d3714c1b5b8276c",
+  "sha256": {
+    "README.md": "83d5bc5eab2536cd4064fc502cc40e987388cc0ed7136067a423bafab1ece81d",
+    "added_tokens.json": "52233b287bd11f2f03d19fb9823e15698d9d55a811e2cce8f02bae2551d97153",
+    "chat_template.jinja": "db61fb01017bd82401d3ffca4f8e066cd56ff6d38d2a30c4058770c0bf7ab49b",
+    "config.json": "a27aebbe2b4dd4be03e8907349eff4354f90ce265c980509218686be93a9abb6",
+    "generation_config.json": "f3f694d69c044000d84e777938fe314137af2ae06014c552332d1c82f5e1b13d",
+    "model.safetensors": "af4f8a7c4c5eb82291759fd828720c7bcfcb92a5274556d13dde3caccf5f427b",
+    "special_tokens_map.json": "d39df6f8ddb132a622394f05a603b166ba5f22d485483e30d06c1821ef4ac9b4",
+    "tokenizer.json": "cab06510581429a52484f103c9df074578506a025c40db1197d3625041566ca7",
+    "tokenizer.model": "aa009fcbc3589a9904d30d04834094fea4653c2ac6d2de2cd1262d4f7a50ceb3",
+    "tokenizer_config.json": "105f9a5740d9be1c455c4979f50ac0d60d9df8b2056498d8ab9a8cdfbdebb4a8"
+  }
+}

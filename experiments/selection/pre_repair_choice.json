@@ -1,0 +1,43 @@
+{
+  "selected": "control-gpu",
+  "config": {
+    "seed": 271828,
+    "epochs": 1,
+    "rank": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "micro_batch_size": 2,
+    "gradient_accumulation_steps": 8,
+    "warmup_fraction": 0.03,
+    "max_grad_norm": 1.0,
+    "checkpoint_every_optimizer_steps": 25,
+    "threads": 8,
+    "model_dtype": "float32",
+    "selection_rule": "dev-only comparison; holdout frozen until selection",
+    "prompt": "exact baseline developer prompt and official tokenizer chat template",
+    "loss": "assistant response tokens only; native tool call syntax; existing chosen text for clarification/cannot",
+    "call_weight": 1
+  },
+  "epochs": 1,
+  "metrics": {
+    "rows": 851,
+    "end_to_end_exact_call_or_correct_heuristic_noncall_route": 0.799059929494712,
+    "binary_call_accuracy": 0.8613396004700352,
+    "three_way_heuristic_route_accuracy": 0.8413631022326674,
+    "tool_name_accuracy_over_expected_call_rows": 0.8043478260869565,
+    "full_call_accuracy_over_expected_call_rows": 0.6920289855072463,
+    "noncall_false_call_rate": 0.12173913043478261,
+    "parse_error_rows": 2
+  }
+}

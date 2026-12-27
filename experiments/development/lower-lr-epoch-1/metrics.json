@@ -1,0 +1,74 @@
+{
+  "rows": 851,
+  "binary_call_accuracy": 0.8296122209165687,
+  "three_way_heuristic_route_accuracy": 0.8202115158636898,
+  "three_way_macro_f1": 0.8246611483710554,
+  "per_route_f1": {
+    "call": 0.78419452887538,
+    "clarify": 0.7723577235772358,
+    "cannot": 0.9174311926605505
+  },
+  "confusion": {
+    "cannot": {
+      "cannot": 250,
+      "malformed_call": 2,
+      "call": 33,
+      "clarify": 5
+    },
+    "clarify": {
+      "call": 91,
+      "clarify": 190,
+      "malformed_call": 3,
+      "cannot": 1
+    },
+    "call": {
+      "call": 258,
+      "clarify": 12,
+      "malformed_call": 2,
+      "cannot": 4
+    }
+  },
+  "tool_name_accuracy_over_expected_call_rows": 0.9130434782608695,
+  "full_call_accuracy_over_expected_call_rows": 0.7934782608695652,
+  "full_call_accuracy_seen_tool": 0.8020304568527918,
+  "full_call_accuracy_unseen_positive_training_tool": 0.7721518987341772,
+  "seen_tool_call_rows": 197,
+  "unseen_tool_call_rows": 79,
+  "argument_exact_value_rate_given_selected_tool": 0.9,
+  "noncall_false_call_rate": 0.22434782608695653,
+  "parseable_available_schema_valid_rate_given_predicted_call": 0.9460154241645244,
+  "end_to_end_exact_call_or_correct_heuristic_noncall_route": 0.7743830787309048,
+  "latency_p50_s": null,
+  "latency_p95_s": null,
+  "notes": "Strict JSON argument equality, no semantic equivalence judgment or runtime tool execution. Noncall reference/prediction labels are heuristic; ambiguous model outputs count as other_text.",
+  "run": {
+    "checkpoint": "google/functiongemma-270m-it",
+    "adapter_sha256": "35834a980347b47f6bbb5646a2462e519455e08b70b37afc6e235fd59719008d",
+    "split": "dev",
+    "revision": "39eccb091651513a5dfb56892d3714c1b5b8276c",
+    "model_sha256": "af4f8a7c4c5eb82291759fd828720c7bcfcb92a5274556d13dde3caccf5f427b",
+    "data_sha256": "c7388162bba62e2fb0a16149f97e7ca956ea0f8a493e6f2880c9b1d35f90e2ee",
+    "train_sha256": "1c69a57ebe14159ad536e9c7fd06f6ceabfeb86cabaf9dba267698f9fa987357",
+    "dtype": "bfloat16",
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 4090",
+    "cuda_runtime": "12.8",
+    "threads": 8,
+    "batch_size": 32,
+    "max_new_tokens": 256,
+    "do_sample": false,
+    "decoding": "active_batch_greedy_dynamic_cache",
+    "prompt": "You are a model that can do function calling with the following functions.\nIf an applicable tool has all required inputs, call it. If required information is missing, ask for it. If the task cannot be completed with these tools, say so. Do not invent information or tools.",
+    "sorting": "input token count, row_id",
+    "transformers": "4.57.3",
+    "torch": "2.8.0+cu128",
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+    "limit": null,
+    "latency_note": "Total synchronized per-batch generation time (not model-load/tokenization or single-request latency)."
+  },
+  "generation_wall_s_total": 76.86016919498798,
+  "generation_wall_s_this_run": 76.86016919498798,
+  "generated_tokens": 24472,
+  "truncated_rows": 3,
+  "parse_error_rows": 7
+}

@@ -1,0 +1,69 @@
+{
+  "rows": 862,
+  "binary_call_accuracy": 0.6902552204176334,
+  "three_way_heuristic_route_accuracy": 0.6380510440835266,
+  "three_way_macro_f1": 0.65025233990441,
+  "per_route_f1": {
+    "call": 0.6693989071038251,
+    "clarify": 0.5011600928074246,
+    "cannot": 0.7801980198019802
+  },
+  "confusion": {
+    "cannot": {
+      "cannot": 197,
+      "clarify": 26,
+      "malformed_call": 20,
+      "other_text": 1,
+      "call": 61
+    },
+    "clarify": {
+      "clarify": 108,
+      "cannot": 3,
+      "call": 154,
+      "malformed_call": 20
+    },
+    "call": {
+      "call": 245,
+      "clarify": 12,
+      "malformed_call": 15
+    }
+  },
+  "tool_name_accuracy_over_expected_call_rows": 0.8529411764705882,
+  "full_call_accuracy_over_expected_call_rows": 0.6544117647058824,
+  "full_call_accuracy_seen_tool": 0.6649214659685864,
+  "full_call_accuracy_unseen_positive_training_tool": 0.6296296296296297,
+  "seen_tool_call_rows": 191,
+  "unseen_tool_call_rows": 81,
+  "argument_exact_value_rate_given_selected_tool": 0.8237986270022883,
+  "noncall_false_call_rate": 0.4322033898305085,
+  "parseable_available_schema_valid_rate_given_predicted_call": 0.8640776699029126,
+  "end_to_end_exact_call_or_correct_heuristic_noncall_route": 0.5603248259860789,
+  "latency_p50_s": null,
+  "latency_p95_s": null,
+  "notes": "Strict JSON argument equality, no semantic equivalence judgment or runtime tool execution. Noncall reference/prediction labels are heuristic; ambiguous model outputs count as other_text.",
+  "run": {
+    "checkpoint": "google/functiongemma-270m-it",
+    "revision": "39eccb091651513a5dfb56892d3714c1b5b8276c",
+    "model_sha256": "af4f8a7c4c5eb82291759fd828720c7bcfcb92a5274556d13dde3caccf5f427b",
+    "data_sha256": "5bfb027ca8053abb23ed813354146db7def6ce9a692a59e185faed7205c8e1e5",
+    "train_sha256": "1c69a57ebe14159ad536e9c7fd06f6ceabfeb86cabaf9dba267698f9fa987357",
+    "dtype": "bfloat16",
+    "device": "cpu",
+    "threads": 8,
+    "batch_size": 32,
+    "max_new_tokens": 256,
+    "do_sample": false,
+    "decoding": "active_batch_greedy_dynamic_cache",
+    "prompt": "You are a model that can do function calling with the following functions.\nIf an applicable tool has all required inputs, call it. If required information is missing, ask for it. If the task cannot be completed with these tools, say so. Do not invent information or tools.",
+    "sorting": "input token count, row_id",
+    "transformers": "4.57.3",
+    "torch": "2.8.0+cpu",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "limit": null,
+    "latency_note": "Batch generation time and total wall time; not single-request latency."
+  },
+  "generation_wall_s_this_run": 515.7777617689994,
+  "generated_tokens": 30357,
+  "truncated_rows": 4,
+  "parse_error_rows": 55
+}

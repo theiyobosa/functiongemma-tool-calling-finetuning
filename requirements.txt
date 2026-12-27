@@ -1,0 +1,13 @@
+accelerate==1.16.0
+dvc==3.65.0
+huggingface-hub==0.36.2
+jsonschema==4.26.0
+mlflow==3.8.1
+pandas==2.2.3
+pathspec==0.12.1
+peft==0.18.1
+pyarrow==25.0.1
+requests==2.34.2
+safetensors==0.8.0
+sentencepiece==0.2.3
+transformers==4.57.3

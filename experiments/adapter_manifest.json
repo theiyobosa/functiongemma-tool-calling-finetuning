@@ -1,0 +1,16 @@
+{
+  "v1": {
+    "adapter_sha256": "d31042117e072dbde4315f1f90acc7a764afed8d0200305586e6bd559d32cc08",
+    "size_bytes": 7626520,
+    "base_model": "google/functiongemma-270m-it",
+    "base_revision": "39eccb091651513a5dfb56892d3714c1b5b8276c",
+    "config_note": "base repo and revision made portable; weight bytes unchanged"
+  },
+  "repaired-v2": {
+    "adapter_sha256": "9633d67af1e6e5207f961e6ff3c92d8fc569a9e884d7a024bd0994a0ead4b731",
+    "size_bytes": 7626520,
+    "base_model": "google/functiongemma-270m-it",
+    "base_revision": "39eccb091651513a5dfb56892d3714c1b5b8276c",
+    "config_note": "base repo and revision made portable; weight bytes unchanged"
+  }
+}

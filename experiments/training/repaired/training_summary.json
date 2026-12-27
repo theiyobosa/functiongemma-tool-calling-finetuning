@@ -1,0 +1,15 @@
+{
+  "steps_completed": 438,
+  "planned_steps": 438,
+  "examples_seen": 7000,
+  "median_optimizer_step_s": 2.114415125484811,
+  "elapsed_s": 944.4644649859983,
+  "estimated_full_epoch_hours": 0.2572538402673187,
+  "smoke": false,
+  "full_epoch_complete": true,
+  "remaining_optimizer_steps": 0,
+  "steps_per_epoch": 438,
+  "completed_epochs": 1,
+  "device": "cuda",
+  "training_dtype": "float32"
+}

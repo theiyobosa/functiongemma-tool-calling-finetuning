@@ -1,0 +1,10 @@
+{
+  "steps_completed": 437,
+  "planned_steps": 437,
+  "examples_seen": 6977,
+  "median_optimizer_step_s": 5.241717046475969,
+  "smoke": false,
+  "full_epoch_complete": true,
+  "remaining_optimizer_steps": 0,
+  "estimated_full_epoch_hours": 0.6362862081416663
+}

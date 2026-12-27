@@ -1,0 +1,99 @@
+{
+  "source": "https://huggingface.co/datasets/nvidia/When2Call",
+  "license": "CC-BY-4.0",
+  "raw_pref_sha256": "a668730d3e52a494b624af64bf03eb0dc539b404186ee9d9b52f416af994d663",
+  "raw_official_mcq_sha256": "471045d2f7195a3c7caff512e7b30a55cb92ac067fa8cf6a8d1877b42ef31986",
+  "source_rows": 9000,
+  "accepted": 8713,
+  "duplicate_rows_removed": 12,
+  "quarantine_reason_counts": {
+    "conflicting_targets_same_context": 81,
+    "call_schema:type": 62,
+    "schema_normalization:unsupported_type:Callable[[float], float]": 28,
+    "call_schema:required": 81,
+    "duplicate_tool_name": 36,
+    "ambiguous_text_label": 16,
+    "matches_official_test_question": 2
+  },
+  "normalized_defaults": {
+    "valid_defaults_retained": 30709,
+    "incompatible_defaults_preserved_as_text": 10031
+  },
+  "splits": {
+    "train": {
+      "rows": 7000,
+      "categories": {
+        "call": 2269,
+        "cannot": 2371,
+        "clarify": 2360
+      },
+      "question_groups": 6503,
+      "calls_with_tool_unseen_in_train": 0
+    },
+    "heldout": {
+      "rows": 862,
+      "categories": {
+        "call": 272,
+        "clarify": 285,
+        "cannot": 305
+      },
+      "question_groups": 807,
+      "calls_with_tool_unseen_in_train": 81
+    },
+    "dev": {
+      "rows": 851,
+      "categories": {
+        "cannot": 290,
+        "clarify": 285,
+        "call": 276
+      },
+      "question_groups": 797,
+      "calls_with_tool_unseen_in_train": 79
+    }
+  },
+  "test_overlap_q_count": 0,
+  "split_rule": "sha256(salt + normalized_question_sha256) % 100, train<80 dev<90 else heldout",
+  "files_sha256": {
+    "train.jsonl": "d70b8818c872cb831213efff9f28f2e6996d158532d6f0e8bbc95fe5f588a77c",
+    "dev.jsonl": "c7388162bba62e2fb0a16149f97e7ca956ea0f8a493e6f2880c9b1d35f90e2ee",
+    "heldout.jsonl": "5bfb027ca8053abb23ed813354146db7def6ce9a692a59e185faed7205c8e1e5",
+    "repair_audit.json": "295c5a883172803bc65a910de918dda577b6a04ed8604e04a8170d9be930f457"
+  },
+  "notes": [
+    "All changed schemas preserve source descriptions and compatible default values; incompatible defaults move into description as source-declared text.",
+    "No missing arguments are invented. All incompatible, duplicate-name or contradictory context rows are quarantined rather than corrected.",
+    "Noncall labels are wording heuristics. They are not human-gold judgments.",
+    "Official test preserved separately; exclusions based only on normalized question, not evaluation outcomes.",
+    "No actual tools are executed.",
+    "23 source-reviewed training-only contexts added; frozen dev and heldout are byte-identical. No new data source, no heldout tuning."
+  ],
+  "version": "v2-training-only-contradiction-repair",
+  "parent_train_sha256": "1c69a57ebe14159ad536e9c7fd06f6ceabfeb86cabaf9dba267698f9fa987357",
+  "added_repaired_training_rows": 23,
+  "repaired_source_row_ids": [
+    7204,
+    4043,
+    3242,
+    4568,
+    2539,
+    1441,
+    8728,
+    6876,
+    2058,
+    2265,
+    2381,
+    2747,
+    3308,
+    3883,
+    4016,
+    4248,
+    4270,
+    5138,
+    4373,
+    8496,
+    6236,
+    6174,
+    8857
+  ],
+  "quarantined_original_rows": 298
+}

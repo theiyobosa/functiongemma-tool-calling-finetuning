@@ -1,0 +1,7 @@
+{
+  "examples": 7000,
+  "all_tokens": 2925481,
+  "max_tokens": 1870,
+  "median_tokens": 374.0,
+  "supervised_tokens": 201665
+}

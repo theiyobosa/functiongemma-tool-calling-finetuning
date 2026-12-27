@@ -1,0 +1,29 @@
+{
+  "seed": 271828,
+  "epochs": 2,
+  "rank": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "learning_rate": 5e-05,
+  "weight_decay": 0.01,
+  "micro_batch_size": 2,
+  "gradient_accumulation_steps": 8,
+  "warmup_fraction": 0.03,
+  "max_grad_norm": 1.0,
+  "checkpoint_every_optimizer_steps": 25,
+  "threads": 8,
+  "model_dtype": "float32",
+  "selection_rule": "dev-only comparison; holdout frozen until selection",
+  "prompt": "exact baseline developer prompt and official tokenizer chat template",
+  "loss": "assistant response tokens only; native tool call syntax; existing chosen text for clarification/cannot",
+  "call_weight": 1.75
+}

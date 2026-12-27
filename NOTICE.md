@@ -1,0 +1,6 @@
+# Third-party materials and license scope
+
+- Repository code: MIT (see LICENSE). It does not grant rights to Google's source model or derivative weights.
+- Base model: [Google FunctionGemma 270M IT](https://huggingface.co/google/functiongemma-270m-it), revision 39eccb091651513a5dfb56892d3714c1b5b8276c. Model and derived adapter distribution are governed by the [Gemma Terms of Use](https://gemma.ai/resources/terms/) and incorporated [Prohibited Use Policy](https://gemma.ai/resources/prohibited-use/). The model repository packages those terms and a Notice.
+- Dataset: NVIDIA Corporation, [When2Call](https://huggingface.co/datasets/nvidia/When2Call), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite Hayley Ross, Ameya Sunil Mahabaleshwarka, Yoshi Suhara, *When2Call: When (not) to Call Tools*, NAACL 2025, [paper](https://aclanthology.org/2025.naacl-long.174/). The project uses the preference training split, derives schema-normalized rows and applies training-only repairs. Raw dataset files are fetched independently from the source and are not redistributed in this repository. Derived manifests/audit and results are attributed here; dataset-derived materials are covered by CC BY 4.0.
+- This is an independent portfolio experiment, not an official Google or NVIDIA benchmark submission or endorsement.
