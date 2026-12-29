@@ -38,6 +38,8 @@ The example scores two fictional tool calls with correct and incorrect arguments
 
 The model is a LoRA adapter, not a standalone base model. Accept Google's gated base-model terms and authenticate to Hugging Face before loading it. See the [model loading instructions](docs/INFERENCE.md) for the actual example, including the experimental v2 adapter.
 
+The verified default example uses `Count emails for yesterday.` and generates `count_emails(day="yesterday")`; it does not execute the function.
+
 ## Project layout
 
 ~~~text
